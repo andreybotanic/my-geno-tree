@@ -1,0 +1,20 @@
+0 HEAD
+1 GEDC
+2 VERS 7.0
+0 @I1@ INDI
+1 NAME Ada /Vale/
+1 SEX F
+1 FAMS @F1@
+1 SOUR @S1@
+2 PAGE 4
+2 DATA
+3 TEXT Ada Vale was survived by her daughter June and her grandson Eli.
+0 @I2@ INDI
+1 NAME June
+1 FAMC @F1@
+0 @F1@ FAM
+1 WIFE @I1@
+1 CHIL @I2@
+0 @S1@ SOUR
+1 TITL Example Weekly, 2 August 1990
+0 TRLR
