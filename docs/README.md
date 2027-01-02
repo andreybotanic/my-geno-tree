@@ -7,6 +7,7 @@
 - [Map providers](maps.md)
 - [Documents and semantic search](documents.md)
 - [Tree actions and confirmations](tree-actions.md)
+- [Importing GEDCOM from obituaries and gravestones](gedcom-import.md)
 - [Chat and AI provider](chat.md)
 - [Voice recognition](voice.md)
 - [External MCP and OAuth](mcp.md)
